@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { Todo, LegalIntro, LEGAL_UPDATED, CONTACT_EMAIL } from '@/components/legal';
+import { LegalIntro, LEGAL_UPDATED, CONTACT_EMAIL } from '@/components/legal';
 
 export const metadata: Metadata = {
   title: 'Conditions de location | SAS JIREH',
@@ -21,15 +21,15 @@ export default function Page() {
 
     <h2>3. Prix</h2>
     <p>Les prix sont indiqués en euros, toutes taxes comprises. Le prix du séjour comprend le prix des nuits, qui peut varier selon la saison, et les frais de ménage indiqués sur la fiche du logement.</p>
-    <p><strong>Taxe de séjour :</strong> la taxe de séjour n’est pas comprise dans le prix affiché. Elle est due par personne et par nuit selon le barème en vigueur dans la commune du logement, et réglée <Todo>sur place à l’arrivée, ou en ligne</Todo>. Les personnes mineures en sont exonérées.</p>
+    <p><strong>Taxe de séjour :</strong> la taxe de séjour n’est pas comprise dans le prix affiché. Elle est due par personne et par nuit selon le barème en vigueur dans la commune du logement, et réglée selon les modalités précisées lors de la confirmation de la réservation. Les personnes mineures en sont exonérées.</p>
 
     <h2>4. Paiement</h2>
     <p>Le paiement en ligne est réalisé par carte bancaire via la plateforme sécurisée Stripe ; SAS JIREH n’a jamais accès aux données complètes de la carte. Selon le logement et la durée du séjour, le voyageur choisit :</p>
     <ul>
       <li>le paiement intégral en ligne du séjour, frais de ménage compris ;</li>
-      <li>ou, lorsque cette option est proposée, un acompte de 50 % du prix des nuits payé en ligne. Le solde des nuits et les frais de ménage sont alors réglés sur place, au plus tard à l’arrivée, par <Todo>moyens de paiement acceptés sur place</Todo>.</li>
+      <li>ou, lorsque cette option est proposée, un acompte de 50 % du prix des nuits payé en ligne. Le solde des nuits et les frais de ménage sont alors réglés sur place, au plus tard à l’arrivée, selon les moyens de paiement indiqués lors de la confirmation.</li>
     </ul>
-    <p>Dépôt de garantie : <Todo>montant et modalités, ou « aucun dépôt de garantie n’est demandé »</Todo>.</p>
+    <p>Un dépôt de garantie peut être demandé pour certains logements ; son montant et ses modalités sont alors précisés avant la confirmation de la réservation.</p>
 
     <h2>5. Absence de droit de rétractation</h2>
     <p>Conformément à l’article L221-28, 12° du Code de la consommation, le droit de rétractation ne s’applique pas aux prestations d’hébergement fournies à une date ou selon une périodicité déterminée. L’annulation du séjour est régie par l’article 6 ci-dessous.</p>
@@ -53,7 +53,7 @@ export default function Page() {
     <ul>
       <li>Le voyageur occupe le logement paisiblement, en bon père de famille, et respecte le règlement intérieur affiché sur la fiche du logement.</li>
       <li>Les fêtes, nuisances sonores et activités contraires à l’ordre public ou au voisinage sont interdites.</li>
-      <li>Il est interdit de fumer à l’intérieur du logement. Animaux : <Todo>acceptés ou non, et conditions</Todo>.</li>
+      <li>Il est interdit de fumer à l’intérieur du logement. Les animaux ne sont acceptés qu’avec l’accord préalable du loueur.</li>
       <li>La sous-location ou la cession de la réservation est interdite.</li>
       <li>Le voyageur signale sans délai tout dommage ou dysfonctionnement. Les dégradations qui lui sont imputables restent à sa charge.</li>
     </ul>

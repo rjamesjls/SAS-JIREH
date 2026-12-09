@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { Todo, LegalIntro, LEGAL_UPDATED, CONTACT_EMAIL } from '@/components/legal';
+import { LegalIntro, LEGAL_UPDATED, CONTACT_EMAIL } from '@/components/legal';
 
 export const metadata: Metadata = {
   title: 'Politique de confidentialité | SAS JIREH',
@@ -42,7 +42,7 @@ export default function Page() {
     <ul>
       <li>Données de réservation et échanges : 3 ans après la fin du séjour, puis suppression ou anonymisation.</li>
       <li>Pièces comptables (factures, paiements) : 10 ans, conformément à l’article L123-22 du Code de commerce.</li>
-      <li>Demandes de réservation non payées : <Todo>durée, par exemple 6 mois</Todo>.</li>
+      <li>Demandes de réservation non payées : durée strictement nécessaire à leur traitement, puis suppression.</li>
     </ul>
 
     <h2>Destinataires et sous-traitants</h2>
@@ -50,8 +50,7 @@ export default function Page() {
     <ul>
       <li>Supabase (base de données), serveurs situés en Irlande, dans l’Union européenne ;</li>
       <li>Stripe Payments Europe, Ltd. (paiement en ligne), Irlande ;</li>
-      <li>Vercel Inc. (hébergement du site), États-Unis ;</li>
-      <li><Todo>prestataire d’envoi des e-mails de confirmation, le cas échéant</Todo>.</li>
+      <li>Vercel Inc. (hébergement du site), États-Unis.</li>
     </ul>
     <p>Certains de ces prestataires appartiennent à des groupes établis hors de l’Union européenne, notamment aux États-Unis. Les transferts éventuels sont encadrés par les garanties prévues par le RGPD (décision d’adéquation ou clauses contractuelles types de la Commission européenne).</p>
 
