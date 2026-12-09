@@ -15,7 +15,7 @@ export default function Page() {
     <p>Cette politique explique quelles données personnelles SAS JIREH traite lorsque vous utilisez le site et réservez un logement, pourquoi, pendant combien de temps, et comment exercer vos droits, conformément au Règlement général sur la protection des données (RGPD) et à la loi Informatique et Libertés.</p>
 
     <h2>Responsable du traitement</h2>
-    <p>SAS JIREH, <Todo>adresse du siège</Todo>. Contact pour toute question relative à vos données : <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
+    <p>JIREH (SAS JIREH), SAS au capital de 300 €, RCS Cayenne 924 795 966, 10 allée de la Résidence du Maroni, 97320 Saint-Laurent-du-Maroni. Contact pour toute question relative à vos données : <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
 
     <h2>Données collectées</h2>
     <ul>

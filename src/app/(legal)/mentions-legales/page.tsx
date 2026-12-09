@@ -16,13 +16,13 @@ export default function Page() {
 
     <h2>Éditeur du site</h2>
     <ul>
-      <li>Dénomination : SAS JIREH</li>
+      <li>Dénomination : JIREH (nom d’usage : SAS JIREH)</li>
       <li>Forme juridique : société par actions simplifiée (SAS)</li>
-      <li>Capital social : <Todo>montant</Todo> €</li>
-      <li>Siège social : <Todo>adresse complète</Todo></li>
-      <li>Immatriculation : RCS <Todo>ville du greffe</Todo> — SIREN <Todo>numéro</Todo></li>
+      <li>Capital social : 300 €</li>
+      <li>Siège social : 10 allée de la Résidence du Maroni, 97320 Saint-Laurent-du-Maroni, Guyane</li>
+      <li>Immatriculation : RCS Cayenne 924 795 966 — EUID FR9731.924795966</li>
       <li>Numéro de TVA intracommunautaire : <Todo>numéro, ou mention « non applicable »</Todo></li>
-      <li>Directeur de la publication : <Todo>nom du président ou de la présidente</Todo></li>
+      <li>Directrice de la publication : Richaldine Nysia Meda, présidente</li>
       <li>Contact : <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> — <Todo>téléphone</Todo></li>
     </ul>
 

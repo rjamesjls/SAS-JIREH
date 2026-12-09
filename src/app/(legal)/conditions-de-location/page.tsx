@@ -13,7 +13,7 @@ export default function Page() {
     <LegalIntro eyebrow="INFORMATIONS LÉGALES" title="Conditions générales de location" updated={LEGAL_UPDATED}/>
 
     <h2>1. Objet</h2>
-    <p>Les présentes conditions régissent la location saisonnière de courte durée des logements meublés proposés par SAS JIREH (ci-après « le loueur ») sur le site, à toute personne physique majeure (ci-après « le voyageur »). La location est consentie pour un usage d’habitation temporaire, à titre de résidence de vacances ou de séjour professionnel. Toute réservation implique l’acceptation des présentes conditions et du règlement propre au logement réservé.</p>
+    <p>Les présentes conditions régissent la location saisonnière de courte durée des logements meublés proposés par la société JIREH, SAS au capital de 300 €, immatriculée au RCS de Cayenne sous le numéro 924 795 966, dont le siège est situé 10 allée de la Résidence du Maroni, 97320 Saint-Laurent-du-Maroni (ci-après « SAS JIREH » ou « le loueur ») sur le site, à toute personne physique majeure (ci-après « le voyageur »). La location est consentie pour un usage d’habitation temporaire, à titre de résidence de vacances ou de séjour professionnel. Toute réservation implique l’acceptation des présentes conditions et du règlement propre au logement réservé.</p>
 
     <h2>2. Réservation</h2>
     <p>Le voyageur choisit ses dates et le nombre de personnes ; le site vérifie la disponibilité et calcule le prix du séjour. La réservation devient ferme à la réception du paiement en ligne et à son enregistrement par le loueur. Tant que le paiement n’est pas confirmé, les dates peuvent être temporairement bloquées mais aucune réservation n’est garantie.</p>
