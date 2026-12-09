@@ -37,7 +37,7 @@ export default function Page() {
     </ul>
 
     <h2>Conception et réalisation</h2>
-    <p>Studio JLS — <Todo>coordonnées, si vous souhaitez les afficher</Todo></p>
+    <p>Studio JLS — Romario James, entrepreneur individuel, SIRET 853 012 615 00011.</p>
 
     <h2>Propriété intellectuelle</h2>
     <p>L’ensemble des éléments du site (textes, logos, marque « Au Royaume de Naina », photographies, mise en page) est la propriété de SAS JIREH ou fait l’objet d’une autorisation d’utilisation. Toute reproduction, représentation ou adaptation, totale ou partielle, sans autorisation écrite préalable est interdite et peut constituer une contrefaçon (articles L335-2 et suivants du Code de la propriété intellectuelle).</p>
