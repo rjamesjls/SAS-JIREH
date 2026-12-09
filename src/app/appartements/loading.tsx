@@ -1,0 +1,1 @@
+export default function Loading(){return <div className="container section" role="status" aria-live="polite"><h1 className="page-title">Chargement des appartements…</h1><p>Nous consultons le catalogue.</p><div className="loading-placeholder" aria-hidden="true"/></div>;}

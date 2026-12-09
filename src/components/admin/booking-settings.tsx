@@ -1,0 +1,3 @@
+import {requireAdmin} from '@/lib/admin-auth';
+import {BookingSettingsForm} from './booking-settings-form';
+export async function BookingSettings(){const {db}=await requireAdmin();const {data,error}=await db.from('booking_settings').select('deposit_enabled,deposit_minimum_nights').eq('id',true).single();return <section className="admin-panel"><h2>Paiement et acompte</h2>{error?<p>Installez la migration réservations pour activer ce réglage. L’acompte sera désactivé par défaut jusqu’au choix du seuil.</p>:<BookingSettingsForm enabled={data.deposit_enabled} minimum={data.deposit_minimum_nights}/>}</section>;}
