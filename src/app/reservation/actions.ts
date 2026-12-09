@@ -38,3 +38,11 @@ export async function startCheckout(input:unknown):Promise<{url?:string;error?:s
  return {url:checkout.url};
  }catch{return {error:'Le paiement n’a pas pu être ouvert. Votre demande peut être conservée : réessayez sans modifier le formulaire ou contactez SAS JIREH.'};}
 }
+export type BusyRange={starts_on:string;ends_on:string};
+// Périodes occupées d'un logement publié (réservations confirmées ou en cours de paiement, blocages) : aucune donnée personnelle.
+export async function getAvailability(property:unknown):Promise<{ranges?:BusyRange[];error?:string}>{
+ if(typeof property!=='string'||!/^[0-9a-f-]{36}$/i.test(property))return {error:'Logement inconnu.'};
+ try{const {data,error}=await publicDatabase().rpc('property_busy_ranges_public',{p_property:property});
+ if(error)return {error:'Disponibilités momentanément indisponibles.'};
+ return {ranges:(data??[]) as BusyRange[]};}catch{return {error:'Disponibilités momentanément indisponibles.'};}
+}

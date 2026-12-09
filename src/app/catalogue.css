@@ -35,3 +35,36 @@
 .card-amenities{list-style:none;padding:0;margin:0 0 4px;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.8125rem;color:var(--muted)}
 .card-amenities li{display:flex;align-items:center;gap:6px}
 .card-amenities .amenity-icon{flex:none;color:var(--bordeaux)}
+
+/* Calendrier des disponibilités */
+.property-availability{margin:10px 0 40px}
+.property-availability .button{margin-top:16px}
+.availability{border:1px solid var(--line);background:var(--white);padding:18px}
+.availability-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.availability-head button{display:flex;align-items:center;justify-content:center;width:38px;height:38px;border:1px solid var(--line);background:var(--white);color:var(--bordeaux);cursor:pointer}
+.availability-head button:disabled{opacity:.35;cursor:default}
+.availability-step{margin:0;font-weight:600;text-align:center;color:var(--bordeaux)}
+.availability-months{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px}
+.availability-title{margin:0 0 8px;text-align:center;font:400 1.05rem var(--serif);text-transform:capitalize}
+.availability-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:2px}
+.availability-weekday{font-size:.6875rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);text-align:center;padding:4px 0}
+.availability-day{aspect-ratio:1;min-height:36px;border:0;background:#f3efe6;color:var(--text);font:inherit;font-size:.875rem;cursor:pointer;padding:0}
+.availability-day:hover:not(:disabled){background:var(--gold-light)}
+.availability-day.past{background:transparent;color:#c9c1bf;cursor:default}
+.availability-day.taken{background:#e9e4e1;color:#a39a98;text-decoration:line-through;cursor:not-allowed}
+.availability-day.checkout{text-decoration:none;color:var(--text);background:linear-gradient(135deg,#f3efe6 50%,#e9e4e1 50%);cursor:pointer}
+.availability-day.in-stay{background:#f2dfe7;color:var(--bordeaux)}
+.availability-day.edge,.availability-day.edge:hover:not(:disabled){background:var(--bordeaux);color:var(--white);font-weight:600}
+.availability-day:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
+.availability-legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;font-size:.8125rem;color:var(--muted)}
+.availability-legend span{display:flex;align-items:center;gap:6px}
+.availability-legend .dot{width:12px;height:12px;display:inline-block}
+.availability-legend .dot.free{background:#f3efe6;border:1px solid var(--line)}
+.availability-legend .dot.taken{background:#e9e4e1;border:1px solid #d6cfcc}
+.availability-legend .dot.stay{background:var(--bordeaux)}
+.availability-hint{margin:10px 0 0;font-size:.875rem;color:var(--error)}
+.availability-summary{margin:10px 0 0;font-size:.9rem}
+.availability-summary .text-link{margin-left:6px}
+.availability-updated{margin:8px 0 0;font-size:.75rem;color:var(--muted)}
+.booking-guests{max-width:220px}
+@media(max-width:560px){.availability{padding:12px}.availability-months{grid-template-columns:1fr}.availability-day{min-height:40px}}
