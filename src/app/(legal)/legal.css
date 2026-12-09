@@ -1,6 +1,7 @@
 .legal{max-width:860px}
 .legal h1{margin-bottom:12px}
 .legal-updated{color:var(--muted);font-size:.875rem}
+.legal-draft{margin:28px 0 8px;padding:16px 20px;border-left:3px solid var(--gold);background:var(--white);font-size:.9375rem}
 .legal h2{font-size:1.6rem;margin:44px 0 14px}
 .legal h3{font-size:1.15rem;margin:26px 0 8px}
 .legal p{margin:0 0 14px}
