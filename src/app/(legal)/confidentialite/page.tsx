@@ -50,7 +50,7 @@ export default function Page() {
     <ul>
       <li>Supabase (base de données), serveurs situés en Irlande, dans l’Union européenne ;</li>
       <li>Stripe Payments Europe, Ltd. (paiement en ligne), Irlande ;</li>
-      <li><Todo>hébergeur du site (Hostinger prévu)</Todo> ;</li>
+      <li>Vercel Inc. (hébergement du site), États-Unis ;</li>
       <li><Todo>prestataire d’envoi des e-mails de confirmation, le cas échéant</Todo>.</li>
     </ul>
     <p>Certains de ces prestataires appartiennent à des groupes établis hors de l’Union européenne, notamment aux États-Unis. Les transferts éventuels sont encadrés par les garanties prévues par le RGPD (décision d’adéquation ou clauses contractuelles types de la Commission européenne).</p>

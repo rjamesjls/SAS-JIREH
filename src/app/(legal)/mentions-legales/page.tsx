@@ -31,7 +31,7 @@ export default function Page() {
 
     <h2>Hébergement</h2>
     <ul>
-      <li>Site internet : <Todo>nom, adresse et téléphone de l’hébergeur (Hostinger prévu)</Todo></li>
+      <li>Site internet : Vercel Inc., 440 N Barranca Avenue #4133, Covina, CA 91723, États-Unis — vercel.com</li>
       <li>Base de données et photographies : Supabase, serveurs situés dans l’Union européenne (Irlande)</li>
       <li>Paiements en ligne : Stripe Payments Europe, Ltd., Dublin (Irlande)</li>
     </ul>
