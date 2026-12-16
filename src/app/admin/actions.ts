@@ -32,6 +32,12 @@ export async function saveProperty(id:string|null,input:unknown):Promise<ActionR
  const query=id?session.db.from('properties').update(payload).eq('id',id):session.db.from('properties').insert(payload);
  const {data,error}=await query.select('id').single();if(error)return {error:error.code==='23505'?'Cette adresse de page est déjà utilisée. Modifiez le slug.':'Enregistrement impossible. Vérifiez les champs et réessayez.'};refresh();return {success:'Appartement enregistré.',id:data.id};
 }
+export async function setBookable(id:string,bookable:boolean):Promise<ActionResult>{
+ const session=await adminSession();if(!session)return {error:'Session expirée ou accès refusé. Reconnectez-vous.'};
+ if(!uuid.safeParse(id).success||typeof bookable!=='boolean')return {error:'Identifiant invalide.'};
+ const {error}=await session.db.from('properties').update({bookable}).eq('id',id).select('id').single();if(error)return {error:'Modification impossible. Vérifiez que la migration « réservable » est installée.'};
+ refresh();return {success:bookable?'L’appartement est de nouveau réservable.':'L’appartement est maintenant indisponible à la réservation.'};
+}
 export async function savePeriod(kind:'rates'|'blocks',input:unknown):Promise<ActionResult>{
  const session=await adminSession();if(!session)return {error:'Accès refusé.'};const parsed=periodSchema.safeParse(input);if(!parsed.success)return {error:parsed.error.issues[0].message};const p=parsed.data;
  if(kind!=='rates'&&kind!=='blocks')return {error:'Opération inconnue.'};

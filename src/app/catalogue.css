@@ -68,3 +68,4 @@
 .availability-updated{margin:8px 0 0;font-size:.75rem;color:var(--muted)}
 .booking-guests{max-width:220px}
 @media(max-width:560px){.availability{padding:12px}.availability-months{grid-template-columns:1fr}.availability-day{min-height:40px}}
+.status.unavailable{display:inline-block;margin:0 8px 12px 0;font-size:.8125rem;padding:5px 10px;background:var(--bordeaux);color:var(--white)}.unavailable-notice{margin:16px 0;padding:16px;background:var(--ivory);border-left:3px solid var(--bordeaux);font-weight:500}

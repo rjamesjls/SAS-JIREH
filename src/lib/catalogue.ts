@@ -7,7 +7,7 @@ export function publicDatabase() {
   if (!url || !key) throw new Error('Configuration Supabase absente');
   return createClient(url, key, { auth: { persistSession: false, autoRefreshToken: false }, global: { fetch: (input, init) => fetch(input, { ...init, cache: 'no-store', signal: AbortSignal.timeout(10000) }) } });
 }
-const columns = 'id,slug,name,collection,public_location,capacity,bedrooms,beds,bathrooms,base_price,cleaning_fee,minimum_nights,summary,description,rules,check_in,check_out,amenities';
+const columns = 'id,slug,name,collection,public_location,capacity,bedrooms,beds,bathrooms,base_price,cleaning_fee,minimum_nights,summary,description,rules,check_in,check_out,amenities,bookable';
 export async function getCatalogue(): Promise<{ properties: Property[]; images: PropertyImage[]; unavailable: boolean }> {
   try {
     const db = publicDatabase();
